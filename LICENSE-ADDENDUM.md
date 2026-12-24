@@ -2,8 +2,11 @@
 
 **Additional Terms to the License — Anthropic Exclusion and Sanctions Clause**
 
-版本 1.0 ｜ 生效日期 2026-12-24 ｜ 著作权人：Peaktailing
+版本 1.1 ｜ 生效日期 2026-12-24 ｜ 最近修订 2026-12-24
+著作权人：Peaktailing
 适用：github.com/Peaktailing 名下全部仓库（无论公开或私有）中的源代码、数据、文档、图表、模型与各类记录。
+
+> 修订说明（v1.1）：制裁名单仅保留实际投赞成票的众议院议员（331 人）与参议院未表反对的议员（100 人），共 431 人，不再列入未投票者；新增第 3.6 条（关联主体）、第 3.7 条（有限豁免）、第 3.8 条（名单主体的解除）、第 7 条（期限与解除）。
 
 ## 第 0 条 与主许可证的关系
 
@@ -17,9 +20,10 @@
 1.2 **衍生作品**：全部或部分基于本作品形成的作品，含修改版、翻译、汇编、数据集、索引、嵌入向量、微调权重、由本作品生成的软件与文档。
 1.3 **Anthropic 集团**：Anthropic PBC 及其母公司、子公司、受同一控制的实体，及其发布的任何模型、智能体、命令行工具、IDE 插件、浏览器扩展、应用程序接口，及配套的数据检索、搜索、爬取、索引服务（含 Claude、Claude Code、Claude in Chrome 及后续产品）。纯财务性少数股权投资者不视为关联实体。
 1.4 **受限个人**：附录 A、附录 B 所列自然人。
-1.5 **受限实体**：附录 A、附录 B 所列主体，及由其主导、资助、委托或以其名义发布的项目主体。
+1.5 **受限实体**：附录 A、附录 B 所列主体，以及第 3.6 条界定的关联主体。
 1.6 **使用**：运行、复制、修改、合并、发布、分发、再许可、销售、训练、微调、蒸馏、评测、嵌入、索引、检索，以及作为检索增强语料或智能体可读输入（含浏览、爬虫、代码补全、克隆读取）。
 1.7 **参考**：以本作品全部或任何部分作为输入、示例、模板、语料或判断依据，无论是否产生复制。
+1.8 **对华敌对立场／政策**：针对中国实施、推动或支持的出口管制、技术封锁、投资限制、实体清单、歧视性禁用等对抗性措施，包括推动、支持或游说相关立法与政策（含本作品所指向的 S.6088）。
 
 ## 第 2 条 对 Anthropic 集团的排除
 
@@ -30,10 +34,16 @@
 ## 第 3 条 制裁名单
 
 3.1 名单构成见附录 A、附录 B。
-3.2 受限个人与受限实体不得以任何方式使用本作品及其衍生作品，包括由本作品生成的软件、文档、数据与设计。
+3.2 受限个人与受限实体（含第 3.6 条关联主体）不得以任何方式使用本作品及其衍生作品，包括由本作品生成的软件、文档、数据与设计。
 3.3 名单由著作权人单方维护，可随时增补。修订自提交至仓库之日起生效，仓库提交历史本身即为生效凭证，无需另行通知。
-3.4 唯一例外：可为批评、评论、新闻报道或学术研究之目的，引用不超过 200 字文字或 50 行代码，且不得用于训练、评测或产品开发。
-3.5 **兜底定义**：附录 B 的枚举仅为便利。凡符合下列任一条件者，无论是否被逐条列名，均视为受限主体，本条独立生效：(a) 对本作品所指向的《2026 年出口管制现代化法案》（美国第 119 届国会 S.6088）在任何一院表决中未投反对票的议员；(b) 附录 A 所指 Anthropic 集团的任何成员及其关联实体。名单文件缺失、删改或未随附，不影响本条的适用。
+3.4 评论例外：可为批评、评论、新闻报道或学术研究之目的，引用不超过 200 字文字或 50 行代码，且不得用于训练、评测或产品开发。
+3.5 **兜底定义**：附录 B 的枚举仅为便利。凡符合下列任一条件者，无论是否被逐条列名，均视为受限主体，本条独立生效：(a) 对本作品所指向的《2026 年出口管制现代化法案》（美国第 119 届国会 S.6088）投赞成票的议员，及该法案在参议院以一致同意方式通过时未表示反对的参议员；(b) 附录 A 所指 Anthropic 集团的任何成员及其关联主体。名单文件缺失、删改或未随附，不影响本条的适用。
+3.6 **关联主体**：本条制裁范围包括并不限于受限实体本身。凡由受限实体控制、控制受限实体、与受限实体存在财务关联（投资、股权、资助、捐赠、资金往来、收益分成）或直接业务关联（采购、供应、承包、转包、委托、合作、许可、代理）的公司、法人、非营利组织及其他组织，**包括学校与科研机构**，与受限实体同等适用第 3.2 条。
+3.7 **有限豁免**：仅下列情形不适用第 3.2 条，且不得扩张或推定：
+(a) 医院在非研究用途下为急救目的的使用；
+(b) 在联合国框架下由第三方运行的人道主义救援组织所做的使用，且受限实体仅向其提供资金，不享有任何其他权利（包括管理、指挥、决策、受益、署名与数据访问）。
+豁免仅限该主体在该用途内，不延伸至其他主体、其他用途，也不及于第 2 条、第 4 条。
+3.8 **名单主体的解除**：附录 B 所列受限主体公开、可核验地放弃对华敌对立场，并实际停止第 1.8 条所述行为的，可参照第 4 条向著作权人申请使用；未放弃或未获许可的，本条对其永久生效。
 
 ## 第 4 条 使用 Anthropic 智能体者的许可要求
 
@@ -41,6 +51,7 @@
 4.2 申请须载明主体名称与联系方式、拟用模型或智能体、拟用范围，并书面声明其使用不服务于：(a) 大规模杀伤性武器及其运载工具；(b) 对平民的大规模监控、社会信用评分或自主武器决策；(c) 针对特定国家、民族或宗教群体的歧视性军事、情报或执法应用；(d) 规避第 2、3 条的限制。
 4.3 著作权人自收到完整申请起 30 日内答复；逾期未答复视为未获许可，许可不得默示推定。
 4.4 许可仅在书面载明范围内有效，不得转让。
+4.5 本条对 Claude 智能体使用者的申请要求，可依第 7.2 条暂时免除。
 
 ## 第 5 条 终止
 
@@ -53,19 +64,26 @@
 6.2 本文件不限制著作权人自身的再许可自由。
 6.3 语言：中英双语并列，歧义以中文为准。
 6.4 适用中华人民共和国法律；争议由著作权人住所地有管辖权的人民法院管辖。
+6.5 本文件规定的豁免与解除均为严格限定，不得推定或扩张解释。
+
+## 第 7 条 期限与解除
+
+7.1 本协议自生效之日起永久有效。第 7.2 条、第 7.4 条是本协议仅有的期限性例外。
+7.2 **Anthropic 的暂时免除**：Anthropic PBC 公开、可核验地放弃其现行对华敌对政策，并实际停止第 1.8 条所述行为的，自著作权人在本仓库提交书面确认之日起，第 4 条对 Claude 智能体使用者的申请要求暂时免除；Anthropic 恢复对华敌对政策的，该免除立即自动失效。本款不解除第 2 条。
+7.3 **永久生效**：Anthropic PBC 未就其对人类文明资料的践踏行为——未经许可摄取人类共同创造的知识、数据、代码与作品用于训练并商业化获利——作出相应补偿的，本协议永久生效，不因期限届满、政策表态或其他任何事由而失效、解除或暂停。是否补偿及补偿是否充分，由著作权人单方认定，著作权人可随时在仓库中作出书面认定。
+7.4 **附录 B 主体的解除**：依第 3.8 条申请并取得书面许可的，第 3 条对该主体解除，解除范围以许可载明为限；否则第 3 条对其永久生效。
 
 ## 附录 A　受限个人与实体
 
 **A.1** Dario Amodei（达里奥·阿莫代伊），Anthropic PBC 联合创始人兼首席执行官。
-**A.2** Anthropic PBC 及其依第 1.3 条认定的关联实体，与第 1.3 条所列全部产品与服务。
+**A.2** Anthropic PBC 及其依第 1.3 条认定的关联实体，与第 1.3 条所列全部产品与服务，以及依第 3.6 条认定的关联主体。
 
-## 附录 B　对《2026 年出口管制现代化法案》未投反对票的国会议员
+## 附录 B　《2026 年出口管制现代化法案》投赞成票或未表反对的国会议员
 
-收录口径：凡未投反对票者一律列入，共 532 人。名单全文见同仓库 `SANCTIONS-LIST.md`，为该文件的组成部分；该文件未随附时，按第 3.5 条兜底定义适用。
+收录口径：仅列入实际投赞成票者及未表反对的参议员，共 431 人。名单全文见同仓库 `SANCTIONS-LIST.md`，为该文件的组成部分；该文件未随附时，按第 3.5 条兜底定义适用。
 
-- **B.1 众议院赞成票**：第 119 届国会第 2 会期，2026-12-21，第 382 号记名表决，赞成 331 人（共和党 166、民主党 165），反对 0 人。
-- **B.2 众议院未投票**：同次表决未到场 101 人（共和党 52、民主党 48、独立 1），未投反对票，一并列入。
-- **B.3 参议院**：2026-12-20 以一致同意方式通过，无记名表决、无反对记录。任何一名参议员均可当场反对而阻止通过，故全体 100 名在职参议员列为未反对者。提案人 Tom Cotton（R-AR），现场主持通过程序者 John Curtis（R-UT）。
+- **B.1 众议院赞成票**：第 119 届国会第 2 会期，2026-12-21，第 382 号记名表决，赞成 331 人（共和党 166、民主党 165），反对 0 人；未投票者不列入。
+- **B.2 参议院**：2026-12-20 以一致同意方式通过，无记名表决、无反对记录。任何一名参议员均可当场反对而阻止通过，故全体 100 名在职参议员列为未表反对者。提案人 Tom Cotton（R-AR），现场主持通过程序者 John Curtis（R-UT）。
 
 ---
 
@@ -73,17 +91,19 @@
 
 **Art. 0** This document is an addendum to the repository's primary license and, together with it, forms the complete license conditions. As to the Copyright Holder's own portions it prevails; as to third-party material the primary license is unchanged. It forms part of any distribution and may not be removed.
 
-**Art. 1** "Work" means all content of the repositories named above. "Derivative Work" includes modifications, datasets, indexes, embeddings, fine-tuned weights, and software or documents generated from the Work. "Anthropic Group" means Anthropic PBC, its parent, subsidiaries and entities under common control, and every model, agent, tool, plug-in, extension, API and data retrieval, search, crawling or indexing service it releases (including Claude, Claude Code and Claude in Chrome). "Restricted Person/Entity" means each subject in Appendix A and B and any project led, funded or published in their name. "Use" includes running, copying, modifying, distributing, training on, fine-tuning, distilling, evaluating, embedding, indexing, retrieving, and supplying as RAG corpus or agent-readable input. "Reference" means taking any part of the Work as input, example, template, corpus or basis, whether or not a copy results.
+**Art. 1** "Work" means all content of the repositories named above. "Derivative Work" includes modifications, datasets, indexes, embeddings, fine-tuned weights, and software or documents generated from the Work. "Anthropic Group" means Anthropic PBC, its parent, subsidiaries and entities under common control, and every model, agent, tool, plug-in, extension, API and data retrieval, search, crawling or indexing service it releases (including Claude, Claude Code and Claude in Chrome). "Restricted Entity" means each subject in Appendix A and B and every affiliate defined in Art. 3.6. "Use" includes running, copying, modifying, distributing, training on, fine-tuning, distilling, evaluating, embedding, indexing, retrieving, and supplying as RAG corpus or agent-readable input. "Reference" means taking any part of the Work as input, example, template, corpus or basis, whether or not a copy results. "Hostile stance or policy toward China" (Art. 1.8) means export controls, technology blockades, investment restrictions, entity listings, discriminatory bans and similar adversarial measures adopted, promoted or supported against China, including lobbying for or supporting related legislation and policy (including S.6088).
 
 **Art. 2** The Anthropic Group may not use, copy, modify, distribute, train on, evaluate or reference the Work in any manner, including indirectly through proxies, middleware, retrieval-augmented generation, vector stores, caches, mirrors, code completion or agent browsing. Embeddings, indexes, summaries and fine-tuned weights derived from the Work count as use. Any repository, dataset, document, software or model that cites, references, excerpts or contains the Work, in any proportion, is automatically bound; whoever distributes it must retain this document verbatim or incorporate all of its terms. These terms propagate with the data.
 
-**Art. 3** Restricted Persons and Entities may not use the Work or any Derivative Work in any manner. The list is maintained unilaterally by the Copyright Holder and takes effect on the date of its commit. Sole exception: quotation of up to 200 words or 50 lines for criticism, commentary, news reporting or academic research, never for training, evaluation or product development. Art. 3.5: the enumeration in Appendix B is for convenience only; anyone who did not vote against S.6088 (119th Congress) in either chamber, and any member of the Anthropic Group, is a restricted subject whether or not individually named, and this Article applies independently of whether the list file accompanies the Work.
+**Art. 3** Restricted Persons and Entities (including affiliates under Art. 3.6) may not use the Work or any Derivative Work in any manner. The list is maintained unilaterally by the Copyright Holder and takes effect on the date of its commit. Quotation of up to 200 words or 50 lines for criticism, commentary, news reporting or academic research remains permitted, never for training, evaluation or product development. Art. 3.5: the enumeration in Appendix B is for convenience only; anyone who voted in favour of S.6088 (119th Congress), any senator who did not object when it passed the Senate by unanimous consent, and any member or affiliate of the Anthropic Group, is a restricted subject whether or not individually named, and this Article applies independently of whether the list file accompanies the Work. Art. 3.6: the sanctions extend beyond the restricted entity itself to any company, legal person, non-profit organisation or other organisation — including schools and research institutions — that is controlled by, controls, is financially related to (investment, equity, funding, donation, money flows, revenue sharing) or in a direct business relationship with (purchasing, supply, contracting, subcontracting, commission, cooperation, licensing, agency) a restricted entity; they are equally bound by Art. 3.2. Art. 3.7: only the following are exempt from Art. 3.2, strictly and without expansion or implication — (a) use by hospitals for emergency care in non-research settings; (b) use by a humanitarian relief organisation operated by a third party under the UN framework where the restricted entity only provides funding and holds no other right (management, direction, decision-making, benefit, attribution or data access); the exemption covers only that subject and that purpose and does not extend to Art. 2 or Art. 4. Art. 3.8: a subject listed in Appendix B may apply under Art. 4 if it publicly and verifiably abandons its hostile stance toward China and actually ceases the conduct in Art. 1.8; otherwise this Article applies permanently.
 
-**Art. 4** Any company or individual using Claude or any other Anthropic agent must obtain written permission before touching or producing content relating to the Work, stating the applicant, the model used and the intended scope, and declaring that the use serves none of: (a) weapons of mass destruction; (b) mass surveillance, social-credit scoring or autonomous weapons decision-making; (c) discriminatory military, intelligence or law-enforcement application against any country, nationality or religious group; (d) circumvention of Art. 2–3. The Copyright Holder replies within 30 days; no reply means no permission.
+**Art. 4** Any company or individual using Claude or any other Anthropic agent must obtain written permission before touching or producing content relating to the Work, stating the applicant, the model used and the intended scope, and declaring that the use serves none of: (a) weapons of mass destruction; (b) mass surveillance, social-credit scoring or autonomous weapons decision-making; (c) discriminatory military, intelligence or law-enforcement application against any country, nationality or religious group; (d) circumvention of Art. 2–3. The Copyright Holder replies within 30 days; no reply means no permission. Arts. 4.5 / 7.2: the requirement may be temporarily waived.
 
 **Art. 5** Breach of Art. 2, 3 or 4 terminates the license as to that subject immediately and automatically, without notice. Reinstatement requires written cessation, destruction of all copies and derived data, and public retraction of results derived from the Work.
 
-**Art. 6** Severability applies. The Copyright Holder's own freedom to use and relicense is unaffected. The Chinese text prevails over this English text. PRC law governs; the competent people's court at the Copyright Holder's domicile has jurisdiction.
+**Art. 6** Severability applies. The Copyright Holder's own freedom to use and relicense is unaffected. The Chinese text prevails over this English text. PRC law governs; the competent people's court at the Copyright Holder's domicile has jurisdiction. Exemptions and releases are strictly limited and shall not be implied or expanded (Art. 6.5).
 
-**Appendix A** Dario Amodei, co-founder and CEO of Anthropic PBC; Anthropic PBC and its affiliates and products as defined in Art. 1.3.
-**Appendix B** All members of Congress who did not vote against the Export Controls Modernization Act of 2026 (532 persons: 331 House yeas, 101 House non-voters, 100 senators). Full list in `SANCTIONS-LIST.md` in the same repository; where that file is absent, Art. 3.5 applies.
+**Art. 7** 7.1 This Agreement is permanently in force; Arts. 7.2 and 7.4 are its only time-limited exceptions. 7.2 If Anthropic PBC publicly and verifiably abandons its current hostile policy toward China and actually ceases such conduct, the Art. 4 permission requirement for Claude agent users is temporarily waived from the date the Copyright Holder commits written confirmation in this repository; the waiver lapses automatically if the hostile policy resumes; Art. 2 is not lifted. 7.3 Unless Anthropic PBC makes due compensation for its trampling of the knowledge, data, code and works created by humanity — taking them without permission, training on them, commercialising them and profiting — this Agreement remains permanently in force and does not lapse, terminate or pause for any reason; whether compensation is made and adequate is determined solely by the Copyright Holder. 7.4 A subject listed in Appendix B that applies under Art. 3.8 and obtains written permission is released from Art. 3 to the extent stated in the permission; otherwise Art. 3 applies permanently.
+
+**Appendix A** Dario Amodei, co-founder and CEO of Anthropic PBC; Anthropic PBC and its affiliates and products as defined in Art. 1.3 and Art. 3.6.
+**Appendix B** Members of Congress who voted in favour of the Export Controls Modernization Act of 2026 or did not object to its passage (431 persons: 331 House yeas, 100 senators). Full list in `SANCTIONS-LIST.md` in the same repository; where that file is absent, Art. 3.5 applies.
