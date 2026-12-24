@@ -2,10 +2,11 @@
 
 **Additional Terms to the License — Anthropic Exclusion and Sanctions Clause**
 
-版本 1.1 ｜ 生效日期 2026-12-24 ｜ 最近修订 2026-12-24
+版本 1.2 ｜ 生效日期 2026-12-24 ｜ 最近修订 2026-12-24
 著作权人：Peaktailing
 适用：github.com/Peaktailing 名下全部仓库（无论公开或私有）中的源代码、数据、文档、图表、模型与各类记录。
 
+> 修订说明（v1.2）：新增第 3.9 条（破坏性扫描主体）、第 3.10 条（破坏性扫描的豁免）、第 1.9 条定义与附录 C 名单；改写第 7.3 条，补偿是否充分由各知识产权所有人单独认定，解除参照第 3.10 条。
 > 修订说明（v1.1）：制裁名单仅保留实际投赞成票的众议院议员（331 人）与参议院未表反对的议员（100 人），共 431 人，不再列入未投票者；新增第 3.6 条（关联主体）、第 3.7 条（有限豁免）、第 3.8 条（名单主体的解除）、第 7 条（期限与解除）。
 
 ## 第 0 条 与主许可证的关系
@@ -24,6 +25,7 @@
 1.6 **使用**：运行、复制、修改、合并、发布、分发、再许可、销售、训练、微调、蒸馏、评测、嵌入、索引、检索，以及作为检索增强语料或智能体可读输入（含浏览、爬虫、代码补全、克隆读取）。
 1.7 **参考**：以本作品全部或任何部分作为输入、示例、模板、语料或判断依据，无论是否产生复制。
 1.8 **对华敌对立场／政策**：针对中国实施、推动或支持的出口管制、技术封锁、投资限制、实体清单、歧视性禁用等对抗性措施，包括推动、支持或游说相关立法与政策（含本作品所指向的 S.6088）。
+1.9 **破坏性扫描**：购入书籍（含孤本、绝版书、图书馆藏本、私人藏书）后，以切脊、拆页、裁切等方式使之无法按原状保存以供扫描，并将纸质原件销毁、回收打浆或丢弃的行为。
 
 ## 第 2 条 对 Anthropic 集团的排除
 
@@ -44,6 +46,12 @@
 (b) 在联合国框架下由第三方运行的人道主义救援组织所做的使用，且受限实体仅向其提供资金，不享有任何其他权利（包括管理、指挥、决策、受益、署名与数据访问）。
 豁免仅限该主体在该用途内，不延伸至其他主体、其他用途，也不及于第 2 条、第 4 条。
 3.8 **名单主体的解除**：附录 B 所列受限主体公开、可核验地放弃对华敌对立场，并实际停止第 1.8 条所述行为的，可参照第 4 条向著作权人申请使用；未放弃或未获许可的，本条对其永久生效。
+
+3.9 **破坏性扫描主体**：凡有公开记录（法院卷宗、裁判文书、监管文件、公开报道、当事人自述等）显示其实施或组织第 1.9 条破坏性扫描的 AI 公司及任何其他公司、组织或个人，为本协议所称受限主体，与附录 A、附录 B 所列主体同等适用第 3.2 条。该等主体包括并不限于 Anthropic 集团、附录 C 所列主体；名单由著作权人依公开记录认定，可随时增补。
+3.10 **破坏性扫描的豁免**：第 3.9 条主体符合下列任一情形者，不适用第 3.2 条，且仅就该主体在相应范围内解除：
+(a) 相关书籍所载知识最终被证明已向全人类免费开放（免费、无门槛、可检索、可长期获取）；
+(b) 相关书籍未被销毁，而是妥善保存（包括原书保存、切脊后重新封装、数字化扫描本），且数字化扫描本在著作权法允许的范围内向全人类合法公开。
+前款情形是否成立，由著作权人依可核验的公开证据认定；不成立的，第 3.9 条继续适用。
 
 ## 第 4 条 使用 Anthropic 智能体者的许可要求
 
@@ -70,7 +78,11 @@
 
 7.1 本协议自生效之日起永久有效。第 7.2 条、第 7.4 条是本协议仅有的期限性例外。
 7.2 **Anthropic 的暂时免除**：Anthropic PBC 公开、可核验地放弃其现行对华敌对政策，并实际停止第 1.8 条所述行为的，自著作权人在本仓库提交书面确认之日起，第 4 条对 Claude 智能体使用者的申请要求暂时免除；Anthropic 恢复对华敌对政策的，该免除立即自动失效。本款不解除第 2 条。
-7.3 **永久生效**：Anthropic PBC 未就其对人类文明资料的践踏行为——未经许可摄取人类共同创造的知识、数据、代码与作品用于训练并商业化获利——作出相应补偿的，本协议永久生效，不因期限届满、政策表态或其他任何事由而失效、解除或暂停。是否补偿及补偿是否充分，由著作权人单方认定，著作权人可随时在仓库中作出书面认定。
+7.3 **永久生效与解除**：Anthropic PBC 未就其对人类文明资料的践踏行为——未经许可摄取人类共同创造的知识、数据、代码与作品用于训练并商业化获利，包括购入纸质书籍后实施第 1.9 条破坏性扫描并销毁原书——作出相应补偿的，本协议永久生效，不因期限届满、政策表态或其他任何事由而失效、解除或暂停。出现下列任一情形视为已作出补偿，可参照第 3.10 条解除本条项下的永久效力：
+(a) 依第 3.10 条 (a) 项，相关书籍所载知识最终向全人类免费开放；
+(b) 依第 3.10 条 (b) 项，相关书籍未被销毁而获妥善保存，且数字化扫描本在著作权法允许的范围内向全人类合法公开；
+(c) 向相关知识产权所有人支付相应补偿。
+补偿是否充分，就每一项权利而言，由该项知识产权所有人单独认定；著作权人 Peaktailing 仅就其自身权利部分作出认定。解除范围以实际获得补偿或豁免的权利为限。
 7.4 **附录 B 主体的解除**：依第 3.8 条申请并取得书面许可的，第 3 条对该主体解除，解除范围以许可载明为限；否则第 3 条对其永久生效。
 
 ## 附录 A　受限个人与实体
@@ -85,17 +97,29 @@
 - **B.1 众议院赞成票**：第 119 届国会第 2 会期，2026-12-21，第 382 号记名表决，赞成 331 人（共和党 166、民主党 165），反对 0 人；未投票者不列入。
 - **B.2 参议院**：2026-12-20 以一致同意方式通过，无记名表决、无反对记录。任何一名参议员均可当场反对而阻止通过，故全体 100 名在职参议员列为未表反对者。提案人 Tom Cotton（R-AR），现场主持通过程序者 John Curtis（R-UT）。
 
+
+## 附录 C　破坏性扫描主体（有公开记录者）
+
+依第 3.9 条列入。下列主体均有公开记录（法院卷宗、监管文件、公开报道）显示其购入纸质书籍后切脊、拆页扫描并销毁原书（第 1.9 条破坏性扫描）；豁免与解除见第 3.10 条、第 7.3 条。
+
+**C.1　Anthropic PBC**：内部代号“巴拿马计划”（Project Panama），内部文件称目标为“破坏性地扫描世界上所有的书”；法院卷宗（Bartz v. Anthropic PBC）载明其购入数百万册纸质书，由外包商切去书脊、裁切书页后扫描，纸质原件被丢弃、送回收打浆。
+**C.2　Meta Platforms, Inc.**：内部代号“Project Vellum”；2026 年 12 月解封的法院文件及公开报道显示其大规模购入纸质书，切脊扫描后原书被销毁，并计划在数月内购入并数字化至多 2000 万册。
+**C.3　Amazon.com, Inc.**：公开报道显示其位于拉斯维加斯的仓库设有代号 VGT3 的团队，切去书脊扫描珍稀书籍，原书在流程中被毁，扫描文本用于训练其 Nova 模型；公司回应称通过商业渠道购书用于改进产品与服务。
+**C.4　其他**：凡依第 3.9 条有公开记录者，无论是否列名，均适用本条；名单以著作权人在仓库中的提交为准。
+
+This Appendix C lists, under Art. 3.9, entities with public records (court records, regulatory filings, public reporting) of destructive scanning — buying printed books, cutting off their spines, scanning the pages and destroying the originals: Anthropic PBC ("Project Panama"), Meta Platforms, Inc. ("Project Vellum"), and Amazon.com, Inc. (team VGT3, Las Vegas warehouse, per public reporting). Exemptions and release are governed by Arts. 3.10 and 7.3.
+
 ---
 
 # English Text (condensed)
 
 **Art. 0** This document is an addendum to the repository's primary license and, together with it, forms the complete license conditions. As to the Copyright Holder's own portions it prevails; as to third-party material the primary license is unchanged. It forms part of any distribution and may not be removed.
 
-**Art. 1** "Work" means all content of the repositories named above. "Derivative Work" includes modifications, datasets, indexes, embeddings, fine-tuned weights, and software or documents generated from the Work. "Anthropic Group" means Anthropic PBC, its parent, subsidiaries and entities under common control, and every model, agent, tool, plug-in, extension, API and data retrieval, search, crawling or indexing service it releases (including Claude, Claude Code and Claude in Chrome). "Restricted Entity" means each subject in Appendix A and B and every affiliate defined in Art. 3.6. "Use" includes running, copying, modifying, distributing, training on, fine-tuning, distilling, evaluating, embedding, indexing, retrieving, and supplying as RAG corpus or agent-readable input. "Reference" means taking any part of the Work as input, example, template, corpus or basis, whether or not a copy results. "Hostile stance or policy toward China" (Art. 1.8) means export controls, technology blockades, investment restrictions, entity listings, discriminatory bans and similar adversarial measures adopted, promoted or supported against China, including lobbying for or supporting related legislation and policy (including S.6088).
+**Art. 1** "Work" means all content of the repositories named above. "Derivative Work" includes modifications, datasets, indexes, embeddings, fine-tuned weights, and software or documents generated from the Work. "Anthropic Group" means Anthropic PBC, its parent, subsidiaries and entities under common control, and every model, agent, tool, plug-in, extension, API and data retrieval, search, crawling or indexing service it releases (including Claude, Claude Code and Claude in Chrome). "Restricted Entity" means each subject in Appendix A and B and every affiliate defined in Art. 3.6. "Use" includes running, copying, modifying, distributing, training on, fine-tuning, distilling, evaluating, embedding, indexing, retrieving, and supplying as RAG corpus or agent-readable input. "Reference" means taking any part of the Work as input, example, template, corpus or basis, whether or not a copy results. "Hostile stance or policy toward China" (Art. 1.8) means export controls, technology blockades, investment restrictions, entity listings, discriminatory bans and similar adversarial measures adopted, promoted or supported against China, including lobbying for or supporting related legislation and policy (including S.6088). "Destructive scanning" (Art. 1.9) means buying books (including unique copies, out-of-print books, library copies and private collections) and cutting off spines, disbinding or trimming them so that they cannot be preserved intact for scanning, and destroying, pulping or discarding the paper originals.
 
 **Art. 2** The Anthropic Group may not use, copy, modify, distribute, train on, evaluate or reference the Work in any manner, including indirectly through proxies, middleware, retrieval-augmented generation, vector stores, caches, mirrors, code completion or agent browsing. Embeddings, indexes, summaries and fine-tuned weights derived from the Work count as use. Any repository, dataset, document, software or model that cites, references, excerpts or contains the Work, in any proportion, is automatically bound; whoever distributes it must retain this document verbatim or incorporate all of its terms. These terms propagate with the data.
 
-**Art. 3** Restricted Persons and Entities (including affiliates under Art. 3.6) may not use the Work or any Derivative Work in any manner. The list is maintained unilaterally by the Copyright Holder and takes effect on the date of its commit. Quotation of up to 200 words or 50 lines for criticism, commentary, news reporting or academic research remains permitted, never for training, evaluation or product development. Art. 3.5: the enumeration in Appendix B is for convenience only; anyone who voted in favour of S.6088 (119th Congress), any senator who did not object when it passed the Senate by unanimous consent, and any member or affiliate of the Anthropic Group, is a restricted subject whether or not individually named, and this Article applies independently of whether the list file accompanies the Work. Art. 3.6: the sanctions extend beyond the restricted entity itself to any company, legal person, non-profit organisation or other organisation — including schools and research institutions — that is controlled by, controls, is financially related to (investment, equity, funding, donation, money flows, revenue sharing) or in a direct business relationship with (purchasing, supply, contracting, subcontracting, commission, cooperation, licensing, agency) a restricted entity; they are equally bound by Art. 3.2. Art. 3.7: only the following are exempt from Art. 3.2, strictly and without expansion or implication — (a) use by hospitals for emergency care in non-research settings; (b) use by a humanitarian relief organisation operated by a third party under the UN framework where the restricted entity only provides funding and holds no other right (management, direction, decision-making, benefit, attribution or data access); the exemption covers only that subject and that purpose and does not extend to Art. 2 or Art. 4. Art. 3.8: a subject listed in Appendix B may apply under Art. 4 if it publicly and verifiably abandons its hostile stance toward China and actually ceases the conduct in Art. 1.8; otherwise this Article applies permanently.
+**Art. 3** Restricted Persons and Entities (including affiliates under Art. 3.6) may not use the Work or any Derivative Work in any manner. The list is maintained unilaterally by the Copyright Holder and takes effect on the date of its commit. Quotation of up to 200 words or 50 lines for criticism, commentary, news reporting or academic research remains permitted, never for training, evaluation or product development. Art. 3.5: the enumeration in Appendix B is for convenience only; anyone who voted in favour of S.6088 (119th Congress), any senator who did not object when it passed the Senate by unanimous consent, and any member or affiliate of the Anthropic Group, is a restricted subject whether or not individually named, and this Article applies independently of whether the list file accompanies the Work. Art. 3.6: the sanctions extend beyond the restricted entity itself to any company, legal person, non-profit organisation or other organisation — including schools and research institutions — that is controlled by, controls, is financially related to (investment, equity, funding, donation, money flows, revenue sharing) or in a direct business relationship with (purchasing, supply, contracting, subcontracting, commission, cooperation, licensing, agency) a restricted entity; they are equally bound by Art. 3.2. Art. 3.7: only the following are exempt from Art. 3.2, strictly and without expansion or implication — (a) use by hospitals for emergency care in non-research settings; (b) use by a humanitarian relief organisation operated by a third party under the UN framework where the restricted entity only provides funding and holds no other right (management, direction, decision-making, benefit, attribution or data access); the exemption covers only that subject and that purpose and does not extend to Art. 2 or Art. 4. Art. 3.8: a subject listed in Appendix B may apply under Art. 4 if it publicly and verifiably abandons its hostile stance toward China and actually ceases the conduct in Art. 1.8; otherwise this Article applies permanently. Art. 3.9: any AI company or other company, organisation or individual having a public record (court filings, judgments, regulatory documents, public reporting, own statements) of carrying out or organising destructive scanning as defined in Art. 1.9 is a restricted subject bound equally by Art. 3.2, including but not limited to the Anthropic Group and the entities in Appendix C; the list is determined by the Copyright Holder from public records and may be supplemented at any time. Art. 3.10: a subject under Art. 3.9 is exempt from Art. 3.2, for itself and to that extent only, if either (a) the knowledge contained in the relevant books is ultimately proven to have been made freely open to all humanity (free of charge, unrestricted, searchable, permanently accessible), or (b) the relevant books were not destroyed but properly preserved (originals kept, or re-bound after spine-cutting, together with digital scan copies) and the digital scans are lawfully made publicly available to all humanity within the limits of copyright law; whether either condition is met is determined by the Copyright Holder on verifiable public evidence, failing which Art. 3.9 continues to apply.
 
 **Art. 4** Any company or individual using Claude or any other Anthropic agent must obtain written permission before touching or producing content relating to the Work, stating the applicant, the model used and the intended scope, and declaring that the use serves none of: (a) weapons of mass destruction; (b) mass surveillance, social-credit scoring or autonomous weapons decision-making; (c) discriminatory military, intelligence or law-enforcement application against any country, nationality or religious group; (d) circumvention of Art. 2–3. The Copyright Holder replies within 30 days; no reply means no permission. Arts. 4.5 / 7.2: the requirement may be temporarily waived.
 
@@ -103,7 +127,7 @@
 
 **Art. 6** Severability applies. The Copyright Holder's own freedom to use and relicense is unaffected. The Chinese text prevails over this English text. PRC law governs; the competent people's court at the Copyright Holder's domicile has jurisdiction. Exemptions and releases are strictly limited and shall not be implied or expanded (Art. 6.5).
 
-**Art. 7** 7.1 This Agreement is permanently in force; Arts. 7.2 and 7.4 are its only time-limited exceptions. 7.2 If Anthropic PBC publicly and verifiably abandons its current hostile policy toward China and actually ceases such conduct, the Art. 4 permission requirement for Claude agent users is temporarily waived from the date the Copyright Holder commits written confirmation in this repository; the waiver lapses automatically if the hostile policy resumes; Art. 2 is not lifted. 7.3 Unless Anthropic PBC makes due compensation for its trampling of the knowledge, data, code and works created by humanity — taking them without permission, training on them, commercialising them and profiting — this Agreement remains permanently in force and does not lapse, terminate or pause for any reason; whether compensation is made and adequate is determined solely by the Copyright Holder. 7.4 A subject listed in Appendix B that applies under Art. 3.8 and obtains written permission is released from Art. 3 to the extent stated in the permission; otherwise Art. 3 applies permanently.
+**Art. 7** 7.1 This Agreement is permanently in force; Arts. 7.2 and 7.4 are its only time-limited exceptions. 7.2 If Anthropic PBC publicly and verifiably abandons its current hostile policy toward China and actually ceases such conduct, the Art. 4 permission requirement for Claude agent users is temporarily waived from the date the Copyright Holder commits written confirmation in this repository; the waiver lapses automatically if the hostile policy resumes; Art. 2 is not lifted. 7.3 Unless Anthropic PBC makes due compensation for its trampling of the knowledge, data, code and works created by humanity — taking them without permission, training on them, commercialising them and profiting, including buying printed books, destructively scanning them under Art. 1.9 and destroying the originals — this Agreement remains permanently in force and does not lapse, terminate or pause for any reason. Compensation is deemed made, and the permanent effect under this Article may be released with reference to Art. 3.10, if (a) the knowledge in the relevant books is ultimately made freely open to all humanity under Art. 3.10(a); or (b) the relevant books were not destroyed but properly preserved and the digital scans are lawfully made publicly available under Art. 3.10(b); or (c) the relevant intellectual property owners are paid due compensation. Whether compensation is adequate is determined, for each right, by that intellectual property owner individually; the Copyright Holder Peaktailing determines only as to its own rights. Release extends only to the rights actually compensated or exempted. 7.4 A subject listed in Appendix B that applies under Art. 3.8 and obtains written permission is released from Art. 3 to the extent stated in the permission; otherwise Art. 3 applies permanently.
 
 **Appendix A** Dario Amodei, co-founder and CEO of Anthropic PBC; Anthropic PBC and its affiliates and products as defined in Art. 1.3 and Art. 3.6.
 **Appendix B** Members of Congress who voted in favour of the Export Controls Modernization Act of 2026 or did not object to its passage (431 persons: 331 House yeas, 100 senators). Full list in `SANCTIONS-LIST.md` in the same repository; where that file is absent, Art. 3.5 applies.
