@@ -1,24 +1,31 @@
 # 制裁名单 / Sanctions List
 
+版本 1.1 ｜ 修订日期 2026-12-24
+
 本文件为 `LICENSE-ADDENDUM.md` 附录 A、附录 B 的完整名单，二者共同构成该作品的许可条件，随作品一并分发。名单增补或修订，以本文件在仓库中的提交记录为准。
 
-- 数据来源：美国众议院书记官办公室第 119 届国会第 2 会期第 382 号记名表决记录；美国参议院 2026-12-19 至 12-20 院会记录；在任议员名单取自 unitedstates/congress-legislators 现行数据集。
-- 制裁对象：Anthropic 首席执行官 Dario Amodei；对《2026 年出口管制现代化法案》（S.6088）未投反对票的国会议员，共 532 人。
+This file is the complete list under Appendices A and B of `LICENSE-ADDENDUM.md`. Together they form the license conditions of the Work and are distributed with it.
+
+- 数据来源：美国众议院书记官办公室第 119 届国会第 2 会期第 382 号记名表决记录（clerk.house.gov/evs/2026/roll382.xml）；美国参议院 2026-12-19 至 12-20 院会记录；在任议员名单取自 unitedstates/congress-legislators 现行数据集。
+- 制裁对象：Anthropic 首席执行官 Dario Amodei；《2026 年出口管制现代化法案》（S.6088）在众议院投赞成票的议员，及该法案在参议院以一致同意方式通过时未表示反对的参议员，共 431 人。
+- 统计：众议院赞成 331 人（共和党 166、民主党 165）、反对 0 人（2026-12-21，第 382 号记名表决）；参议院 100 人（2026-12-20，一致同意，无记名）。
+- 适用范围：不限于本名单所列主体本身，并及于其关联公司、法人、非营利组织、学校等（第 3.6 条）；有限豁免见第 3.7 条；解除条件见第 3.8 条、第 7.4 条。
 
 ---
 
 ## 附录 A　受限个人与实体
 
-**A.1** Dario Amodei（达里奥·阿莫代伊）— Anthropic PBC 联合创始人兼首席执行官。
-**A.2** Anthropic PBC 及其母公司、子公司、受同一控制的实体，以及其发布的全部模型、智能体、开发工具与数据检索、搜索、索引服务。
+**A.1　Dario Amodei（达里奥·阿莫代伊）** — Anthropic PBC 联合创始人兼首席执行官。
+
+**A.2　Anthropic PBC** 及其母公司、子公司、受同一控制的实体，以及其发布的全部模型、智能体、开发工具与数据检索、搜索、索引服务（含 Claude、Claude Code、Claude in Chrome 及后续产品）。
 
 ---
 
-## 附录 B　国会议员（532 人）
+## 附录 B　国会议员（431 人）
 
 ### B.1　众议院赞成票（331 人）
 
-2026-12-21，第 382 号记名表决，赞成 331 人、反对 0 人。按州排列，括号内为选区与党派。
+2026-12-21，第 382 号记名表决，赞成 331 人、反对 0 人。按州排列，括号内为选区与党派。未投票者不列入。
 
 **AK**（1）：Nicholas J. Begich III（AK-AL，R）
 
@@ -118,71 +125,9 @@
 
 **WY**（1）：Harriet M. Hageman（WY-AL，R）
 
-### B.2　众议院未投票（101 人）
+### B.2　参议院（100 人）
 
-同次表决未到场投票、未投反对票者。
-
-**AL**（1）：Terri A. Sewell（AL-7，D）
-
-**CA**（23）：James Gallagher（CA-1，R）、Jared Huffman（CA-2，D）、Kevin Kiley（CA-3，I）、Tom McClintock（CA-5，R）、Doris O. Matsui（CA-7，D）、John Garamendi（CA-8，D）、Mark DeSaulnier（CA-10，D）、Nancy Pelosi（CA-11，D）、Adam Gray（CA-13，D）、Kevin Mullin（CA-15，D）、Ro Khanna（CA-17，D）、Zoe Lofgren（CA-18，D）、Jim Costa（CA-21，D）、Jay Obernolte（CA-23，R）、Raul Ruiz（CA-25，D）、Julia Brownley（CA-26，D）、Ken Calvert（CA-41，R）、Robert Garcia（CA-42，D）、Maxine Waters（CA-43，D）、J. Luis Correa（CA-46，D）、Darrell Issa（CA-48，R）、Sara Jacobs（CA-51，D）、Juan Vargas（CA-52，D）
-
-**CO**（1）：Diana DeGette（CO-1，D）
-
-**CT**（1）：Jahana Hayes（CT-5，D）
-
-**FL**（9）：Neal P. Dunn（FL-2，R）、Kat Cammack（FL-3，R）、Daniel Webster（FL-11，R）、Anna Paulina Luna（FL-13，R）、Vern Buchanan（FL-16，R）、W. Gregory Steube（FL-17，R）、Byron Donalds（FL-19，R）、Lois Frankel（FL-22，D）、Maria Elvira Salazar（FL-27，R）
-
-**GA**（2）：Henry C. "Hank" Johnson, Jr.（GA-4，D）、Richard McCormick（GA-7，R）
-
-**IL**（2）：Delia C. Ramirez（IL-3，D）、Janice D. Schakowsky（IL-9，D）
-
-**KY**（4）：James Comer（KY-1，R）、Thomas Massie（KY-4，R）、Harold Rogers（KY-5，R）、Andy Barr（KY-6，R）
-
-**LA**（2）：Clay Higgins（LA-3，R）、Cleo Fields（LA-6，D）
-
-**MD**（1）：Kweisi Mfume（MD-7，D）
-
-**MI**（6）：Jack Bergman（MI-1，R）、Debbie Dingell（MI-6，D）、Lisa C. McClain（MI-9，R）、John James（MI-10，R）、Haley M. Stevens（MI-11，D）、Rashida Tlaib（MI-12，D）
-
-**MN**（1）：Angie Craig（MN-2，D）
-
-**MO**（3）：Ann Wagner（MO-2，R）、Robert F. Onder, Jr.（MO-3，R）、Mark Alford（MO-4，R）
-
-**MS**（1）：Mike Ezell（MS-4，R）
-
-**MT**（2）：Ryan K. Zinke（MT-1，R）、Troy Downing（MT-2，R）
-
-**NC**（4）：Gregory F. Murphy（NC-3，R）、Chuck Edwards（NC-11，R）、Brad Knott（NC-13，R）、Tim Moore（NC-14，R）
-
-**NJ**（2）：Donald Norcross（NJ-1，D）、Bonnie Watson Coleman（NJ-12，D）
-
-**NV**（1）：Mark E. Amodei（NV-2，R）
-
-**NY**（5）：Nydia M. Velázquez（NY-7，D）、Daniel S. Goldman（NY-10，D）、Ritchie Torres（NY-15，D）、Elise M. Stefanik（NY-21，R）、Nicholas A. Langworthy（NY-23，R）
-
-**OH**（3）：Greg Landsman（OH-1，D）、Max L. Miller（OH-7，R）、Emilia Strong Sykes（OH-13，D）
-
-**OK**（1）：Stephanie I. Bice（OK-5，R）
-
-**PA**（2）：Scott Perry（PA-10，R）、Guy Reschenthaler（PA-14，R）
-
-**SC**（4）：Nancy Mace（SC-1，R）、William R. Timmons IV（SC-4，R）、Ralph Norman（SC-5，R）、Russell Fry（SC-7，R）
-
-**TN**（2）：Scott DesJarlais（TN-4，R）、Steve Cohen（TN-9，D）
-
-**TX**（8）：Dan Crenshaw（TX-2，R）、August Pfluger（TX-11，R）、Craig A. Goldman（TX-12，R）、Veronica Escobar（TX-16，D）、Chip Roy（TX-21，R）、Julie Johnson（TX-32，D）、Marc A. Veasey（TX-33，D）、Lloyd Doggett（TX-37，D）
-
-**VA**（1）：Robert J. Wittman（VA-1，R）
-
-**WA**（7）：Suzan K. DelBene（WA-1，D）、Dan Newhouse（WA-4，R）、Emily Randall（WA-6，D）、Pramila Jayapal（WA-7，D）、Kim Schrier（WA-8，D）、Adam Smith（WA-9，D）、Marilyn Strickland（WA-10，D）
-
-**WI**（1）：Tony Wied（WI-8，R）
-
-**WV**（1）：Carol D. Miller（WV-1，R）
-
-### B.3　参议院（100 人）
-
-2026-12-20 以一致同意方式通过 S.6088，无记名表决、无反对记录。任何一名参议员均可当场反对而阻止通过，故全体在职参议员列为未反对者。
+2026-12-20 以一致同意方式通过 S.6088，无记名表决、无反对记录。任何一名参议员均可当场反对而阻止通过，故全体在职参议员列为未表反对者。
 
 **AK**：Dan Sullivan（R）、Lisa Murkowski（R）
 
@@ -283,3 +228,12 @@
 **WV**：James C. Justice（R）、Shelley Moore Capito（R）
 
 **WY**：Cynthia M. Lummis（R）、John Barrasso（R）
+
+---
+
+## 说明
+
+1. 本名单记录公开表决行为，不包含对个人品格或动机的评价。
+2. 名单主体与本作品的关系仅由本文件及 `LICENSE-ADDENDUM.md` 第 3 条界定，不产生本作品许可之外的其他法律效果。
+3. 名单如与官方表决记录不一致，以官方记录为准，并以提交修正的方式更新本文件。
+4. 附录 B 所列主体如公开、可核验地放弃对华敌对立场，可参照 `LICENSE-ADDENDUM.md` 第 4 条申请使用（第 3.8 条、第 7.4 条）；未放弃或未获许可的，第 3 条对其永久生效。
