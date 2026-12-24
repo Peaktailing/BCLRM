@@ -2,7 +2,7 @@
 
 **Additional Terms to the License — Anthropic Exclusion, Sanctions List and Destructive Uptake Clause**
 
-版本 1.7 ｜ 生效日期 2026-12-24 ｜ 最近修订 2026-12-24
+版本 1.0 ｜ 生效日期 2026-12-24 ｜ 最近修订 2026-12-24
 Copyright (c) 2026 本作品各著作权人 (the copyright holders of the Work)
 
 适用：本附加条款随附的仓库（包括其后续版本、副本、衍生作品与再分发物，无论公开或私有）中的源代码、数据、文档、图表、模型与各类记录。本附加条款随本作品一并分发，不得单独删除；任何人均可将本附加条款文本原样用于其自身作品。
